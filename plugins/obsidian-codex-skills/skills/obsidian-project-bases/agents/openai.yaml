@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian Project Bases"
+  short_description: "Create project database views in Obsidian"
+  default_prompt: "Use $obsidian-project-bases to create or update an Obsidian Base for software project notes."

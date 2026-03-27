@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian Project Markdown"
+  short_description: "Create linked Obsidian project notes"
+  default_prompt: "Use $obsidian-project-markdown to create or edit a linked Obsidian note for a software project vault."

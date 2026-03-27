@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian Project Vault"
+  short_description: "Plan and structure a software vault"
+  default_prompt: "Use $obsidian-project-vault to structure an Obsidian knowledge vault for software projects."

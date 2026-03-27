@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Obsidian plugin icon">
+  <rect width="128" height="128" rx="28" fill="#6B7CFF"/>
+  <path d="M38 25h32l20 24v53H58L38 79V25z" fill="#F7F8FF"/>
+  <path d="M70 25v24H90" fill="none" stroke="#6B7CFF" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M54 56h22M54 72h18" fill="none" stroke="#6B7CFF" stroke-width="8" stroke-linecap="round"/>
+</svg>

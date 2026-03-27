@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-label="Obsidian logo">
+  <rect width="640" height="240" rx="32" fill="#111827"/>
+  <rect x="28" y="28" width="184" height="184" rx="28" fill="#6B7CFF"/>
+  <path d="M84 64h48l32 38v82h-52L84 147V64z" fill="#F7F8FF"/>
+  <path d="M132 64v38h32" fill="none" stroke="#6B7CFF" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M108 118h36M108 144h28" fill="none" stroke="#6B7CFF" stroke-width="10" stroke-linecap="round"/>
+  <text x="248" y="106" fill="#F9FAFB" font-family="Helvetica, Arial, sans-serif" font-size="46" font-weight="700">Obsidian</text>
+  <text x="248" y="152" fill="#CBD5E1" font-family="Helvetica, Arial, sans-serif" font-size="24">Codex skills for software project vaults</text>
+</svg>

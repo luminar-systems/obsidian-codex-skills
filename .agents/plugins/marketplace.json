@@ -1,0 +1,20 @@
+{
+  "name": "obsidian-community",
+  "interface": {
+    "displayName": "Obsidian Community Plugins"
+  },
+  "plugins": [
+    {
+      "name": "obsidian-codex-skills",
+      "source": {
+        "source": "local",
+        "path": "./plugins/obsidian-codex-skills"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

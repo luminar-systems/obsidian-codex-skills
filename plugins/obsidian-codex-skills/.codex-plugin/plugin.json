@@ -1,0 +1,42 @@
+{
+  "name": "obsidian-codex-skills",
+  "version": "0.1.0",
+  "description": "Community Codex skills for building software project knowledge vaults in Obsidian with Markdown, Bases, and JSON Canvas.",
+  "author": {
+    "name": "luminar-systems",
+    "url": "https://github.com/luminar-systems"
+  },
+  "homepage": "https://github.com/luminar-systems/obsidian-codex-skills",
+  "repository": "https://github.com/luminar-systems/obsidian-codex-skills",
+  "license": "MIT",
+  "keywords": [
+    "obsidian",
+    "markdown",
+    "bases",
+    "json-canvas",
+    "pkm",
+    "software-projects",
+    "second-brain"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Obsidian Codex Skills",
+    "shortDescription": "Build software project knowledge vaults in Obsidian",
+    "longDescription": "A community plugin that packages Codex skills for software teams using Obsidian as a second brain. It includes linked Markdown note workflows, Obsidian Bases dashboards, JSON Canvas maps, and a vault-planning coordinator skill. This plugin is not affiliated with or endorsed by Obsidian (Dynalist Inc.).",
+    "developerName": "luminar-systems",
+    "category": "Productivity",
+    "capabilities": [
+      "Write",
+      "Reference",
+      "Planning"
+    ],
+    "defaultPrompt": [
+      "Create a linked Obsidian note for this ADR.",
+      "Build an Obsidian Base for incident tracking.",
+      "Design a JSON Canvas for this system map."
+    ],
+    "brandColor": "#6B7CFF",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/logo.svg"
+  }
+}

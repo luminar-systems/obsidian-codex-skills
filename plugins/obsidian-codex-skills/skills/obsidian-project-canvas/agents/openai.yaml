@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian Project Canvas"
+  short_description: "Create software project JSON canvases"
+  default_prompt: "Use $obsidian-project-canvas to create or update a JSON Canvas for a software project knowledge vault."
